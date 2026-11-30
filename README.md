@@ -13,7 +13,7 @@
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/KuhikarPranjal)
 [![Portfolio](https://img.shields.io/badge/Portfolio-pranjalkuhikar.com-FF7A00?style=for-the-badge&logo=firefox&logoColor=white)](https://pranjalkuhikar.com)
 [![Profile Views](https://komarev.com/ghpvc/?username=pranjalkuhikar&label=Profile+Views&color=6366f1&style=for-the-badge)](https://github.com/pranjalkuhikar)
-
+ 
 </div>
 
 <br/>
