@@ -8,7 +8,7 @@
 </a>
 
 <br/>
-
+ 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranjal-kuhikar/)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/KuhikarPranjal)
 [![Portfolio](https://img.shields.io/badge/Portfolio-pranjalkuhikar.com-FF7A00?style=for-the-badge&logo=firefox&logoColor=white)](https://pranjalkuhikar.com)
