@@ -243,3 +243,4 @@ Each project ends with a **⚠️ Known limitations** section — what it doesn'
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14b8a6,50:6366f1,100:0f172a&height=110&section=footer" width="100%" alt="footer" />
 
 </div>
+<!-- Last reviewed: 2026-12-22 -->
